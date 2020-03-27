@@ -15,3 +15,7 @@ to Do:
 3) Push notification for when requests are submitted (for the admins) and notification when accepted or rejected (for students)
 4) Check in feature where students can confirm they are back on campus after leaving - tied to the individual trip requests
 5) Possibly a filter system for archived requests so admins can search by year or name 
+6) IOS Bug: Home Page Title does not show, Form Gender Text large and bold---I think the problems is coming from the css file
+
+
+
